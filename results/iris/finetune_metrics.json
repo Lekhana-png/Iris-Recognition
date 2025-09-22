@@ -1,0 +1,40 @@
+{
+  "top1": 0.665,
+  "top5": 0.7683333333333333,
+  "macro_avg": {
+    "precision": 0.6895555555555556,
+    "recall": 0.665,
+    "f1-score": 0.6481428571428571,
+    "support": 600.0
+  },
+  "weighted_avg": {
+    "precision": 0.6895555555555556,
+    "recall": 0.665,
+    "f1-score": 0.6481428571428571,
+    "support": 600.0
+  },
+  "classes": 300,
+  "images_train": 2400,
+  "images_test": 600,
+  "config": {
+    "EYE_FILTER": "L",
+    "K_PERSONS": 300,
+    "MAX_PER_PERSON": 0,
+    "IMG_SIZE": 256,
+    "BATCH_SIZE": 32,
+    "epochs_linprobe": 5,
+    "epochs_finetune": 20,
+    "lr_linprobe": 0.001,
+    "lr_finetune": 0.0003,
+    "weight_decay": 0.0001,
+    "train_rolls": [
+      -8,
+      8
+    ],
+    "test_shifts": [
+      -4,
+      0,
+      4
+    ]
+  }
+}
